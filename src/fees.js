@@ -1,7 +1,7 @@
 export const HOURLY_RATE = 3;
 export const DAILY_MAX = 20;
 const GRACE_MINUTES = 30;
-
+//test
 export function parkingFee(minutes) {
 	if (minutes <= 30) {
 		return 0;
